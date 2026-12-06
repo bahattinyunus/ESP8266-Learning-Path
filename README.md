@@ -118,3 +118,7 @@ Bu proje açık kaynaklı bir inisiyatiftir. Kodunuzla bu evreni genişletmek is
 <div align="center">
 <sub>© 2025 Bahattin Yunus Çetin. MIT Lisansı altında gururla sunulur.</sub>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
