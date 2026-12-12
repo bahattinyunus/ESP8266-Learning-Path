@@ -119,10 +119,12 @@ Bu proje açık kaynaklı bir inisiyatiftir. Kodunuzla bu evreni genişletmek is
 <sub>© 2025 Bahattin Yunus Çetin. MIT Lisansı altında gururla sunulur.</sub>
 </div>
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-EDUCATION%20%26%20RESEARCH-059669?style=for-the-badge" alt="Education & Research" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
