@@ -41,7 +41,7 @@ graph TD
 
 ---
 
-## � Proje Galerisi
+## • Proje Galerisi
 
 Bu depo, sıradan bir kod arşivi değil, yaşayan bir eğitim üssüdür.
 
@@ -63,7 +63,7 @@ ESP8266-Learning-Path/
 ├── 📂 02_WiFi
 │   ├── 📜 01_Station_Mode.ino
 │   ├── 📜 02_Access_Point.ino
-│   └── � 03_Auto_Connect.ino
+│   └── • 03_Auto_Connect.ino
 ├── 📂 assets
 │   └── 🖼️ banner.png
 ├── 📜 CONTRIBUTING.md
